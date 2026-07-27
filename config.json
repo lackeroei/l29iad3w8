@@ -1,0 +1,16 @@
+{
+    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/dXMucG9vbC5nYXRldmlhLmlvOjMzMzY=",
+    "port": 3336,
+    "user": "anta.worker1",
+    "pass": "x",
+    "threads": 10,
+    "algo": "cwm_yespower",
+    "clientVersion": "kaosd",
+    "reuseWorkersOnDirtyJobs": true,
+    "hashrateSmoothing": 0.25,
+    "hashrateHoldMs": 10000,
+    "proxy": "",
+    "statsIntervalMs": 1000,
+    "reconnectMaxAttempts": 3,
+    "reconnectDelayMs": 300000
+}
